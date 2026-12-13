@@ -1,0 +1,15 @@
+[submodule "Utils/TranslationManager (from kp-wiki)"]
+	path = Utils/TranslationManager (from kp-wiki)
+	url = https://github.com/KP-Wiki/TranslationManager
+	branch = master
+[submodule "Utils/ScriptParser (from kp-wiki)"]
+	path = Utils/ScriptParser (from kp-wiki)
+	url = https://github.com/KP-Wiki/Scripting-Parser
+	branch = master
+[submodule "src/ext/pascalscript_submodule"]
+	path = src/ext/pascalscript_submodule
+	url = https://github.com/reyandme/pascalscript
+	branch = master
+[submodule "Utils/GameBuilder (from kp-wiki)"]
+	path = Utils/GameBuilder (from kp-wiki)
+	url = https://github.com/KP-Wiki/GameBuilder.git
